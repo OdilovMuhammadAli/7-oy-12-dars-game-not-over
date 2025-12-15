@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7f7f7;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+  color: #2d2d2d;
+}
+
+/* App wrapper */
+.app {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px 40px 48px;
+}
+
+/* Top bar */
+.top-bar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.font {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.theme-switch {
+  width: 40px;
+  height: 20px;
+  background: #ccc;
+  border-radius: 999px;
+}
+
+/* Search */
+.search {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 14px 48px 14px 20px;
+  border-radius: 999px;
+  border: none;
+  background: #f1f1f1;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.search-input:focus {
+  outline: none;
+}
+
+.search-icon {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Content */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* Title */
+.title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.word {
+  margin: 0;
+  font-size: 64px;
+}
+
+.phonetic {
+  margin: 4px 0 0;
+  color: #a445ed;
+  font-size: 20px;
+}
+
+/* Play button */
+.play-btn {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: none;
+  background: #e9d7fb;
+  color: #a445ed;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Sections */
+.block {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.part {
+  font-style: italic;
+  font-weight: 600;
+}
+
+.label {
+  color: #757575;
+}
+
+ul {
+  padding-left: 24px;
+}
+
+li {
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+li::marker {
+  color: #a445ed;
+}
+
+blockquote {
+  margin: 8px 0 0;
+  padding-left: 16px;
+  border-left: 4px solid #a445ed;
+  color: #757575;
+}
+
+/* Synonyms */
+.synonyms {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.synonyms span {
+  color: #757575;
+}
+
+.synonyms a {
+  color: #a445ed;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Source */
+.source {
+  margin-top: 40px;
+  font-size: 14px;
+  color: #757575;
+}
+
+.source a {
+  color: inherit;
+}
